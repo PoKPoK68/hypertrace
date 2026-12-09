@@ -4,6 +4,36 @@ All notable changes to HyperTrace (formerly LMU App) are documented here.
 
 ---
 
+## [1.5.4]
+
+### Pedals
+
+- **The trace's width is a setting.** Trace width, in the overlay's
+  settings, from 40 to 300 px. It stays at 72 px, its width until now,
+  until you change it.
+
+### Standings
+
+- **The Tower's class header, as an option.** Class header, in the Header
+  settings: Fade paints each class's header in its color, fading out by the
+  end of the name column, as on the broadcast Tower. The driver count
+  follows the class name, and the other classes' counts follow in gray on
+  the same line. Badge, the header until now, stays the default.
+
+### Le Mans Ultimate
+
+- **The Innovation class**, new in the game with the Garage 56 NASCAR. It
+  reads IC on the overlays and boards, in its own gray (#9C9C9C), comes
+  between LMP3 and GTE in the class order, and has its own row in Class
+  colors and in the presets per class.
+
+### Manufacturer logos
+
+- **Chevrolet**, for the Garage 56 NASCAR, on every board that shows a
+  logo. The Corvette keeps its own.
+
+---
+
 ## [1.5.3]
 
 ### Broadcast
