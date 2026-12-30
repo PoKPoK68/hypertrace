@@ -4,6 +4,150 @@ All notable changes to HyperTrace (formerly LMU App) are documented here.
 
 ---
 
+## [1.6.0]
+
+### App
+
+- **A new look.** The app's windows use flat, solid colors, with clearer
+  switches, menus and buttons, the same in every window.
+- **Click an overlay to set it up.** In the overlay lists, click a name to
+  open its settings; the switch beside it only turns it on or off.
+- **Save as… no longer overwrites.** A name already in use is refused;
+  Save is what updates an existing preset.
+- **Clearer settings.** Every overlay's settings use the same sections, in
+  the same order.
+
+### All overlays
+
+- **Settings per session.** An overlay can have its own settings in
+  practice, qualifying and race, on your screen and in the stream. At the
+  bottom of its settings, pick a session and change what should differ
+  there; the rest goes on following All sessions. The overlay switches by
+  itself as the session changes, and presets keep these settings too.
+- **The accent bar runs into the rounded corners.** It starts at the very
+  left edge of every overlay, stream overlay and broadcast board, cut by
+  the panel's rounded corner, instead of starting past the curve with a
+  patch of bare panel to its left. The bar along the top of the app's own
+  windows does the same.
+- **The class color stays inside the border.** On the driver info boards,
+  the Standings and the Relative, it no longer runs over the panel's thin
+  border in the rounded corners.
+- **Overlays come back on screen.** An overlay left partly or wholly off
+  the screens, after going from three screens to one, changing the
+  resolution or loading a preset made on another setup, is moved onto the
+  nearest screen and stays there. This is checked at launch, after a
+  preset loads and a second after the display changes. An overlay that
+  only straddles two screens is left alone.
+- **An overlay in the top-left corner stays there.** One placed in the
+  very top-left corner of the main screen went back to its default place
+  at the next launch.
+
+### Dashboard
+
+- **Speed & Gear becomes the Dashboard.** Left to right: the car's damage,
+  the clutch, brake and throttle bars, then the shift lights with the gear
+  and speed under them, beside the VE, the fuel and the battery, each its
+  figure over a thin bar, the VE and the fuel with the laps they last at
+  what the last lap used: 45.2L · 16.1 laps. Every part can be switched
+  off on its own in the Driving and Car settings, each pedal included, and the
+  board narrows to what is left. Everything is shown by default. The
+  damage and the VE are Le Mans Ultimate only. Its place on screen and its
+  size and opacity are kept.
+
+### Electronics
+
+- **A new Electronics overlay.** Your car's electronics settings, one tile
+  each, five to a row: TC, TC cut, TC slip, ABS, brake bias, brake
+  migration, motor map and the front and rear anti-roll bars, each
+  beside the car's maximum (TC 3/8). A setting your car does not have is
+  not shown, and each tile can be switched off. Le Mans Ultimate only, and
+  off until you switch it on.
+
+### Standings
+
+- **A checkered flag behind every car that has finished.** At the end of
+  a race, each car's row fades in the same faint checkered flag as on the
+  Tower once it has taken the flag.
+
+### Track Map
+
+- **The track has an outline.** A line along both sides of the track, gray
+  at first, in the color you pick in the settings. The track itself is a
+  little wider.
+
+### Broadcast
+
+- **Race control.** A new window, opened from the Broadcast page beside
+  Live timing, lists the session's hard contacts, between cars or with a
+  wall or an object, newest first. Click one to see it again in the
+  game's replay, on the car involved; Back to live returns to the race.
+- **The boards make way for a replay.** While the game shows its replay,
+  the boards leave the picture and the Tower keeps only its header,
+  reading REPLAY: its rows slide up under the header, which then narrows
+  to fit the word, and the way back to live plays it in reverse.
+- **Battle.** A new board for the race: the followed car against its
+  nearest rival in its class, with the gap and their last laps compared,
+  at the bottom of the picture; or, when three cars or more run together
+  within the battle gap (1.0 s by default, in General settings), the whole
+  group at the bottom right. It is switched on from the Broadcast page, in
+  Driver info's place.
+- **Where the driver started.** In a race, the driver card's best lap takes
+  turns with the class position the car started from (STARTED P5), every
+  15 seconds.
+- **The watched car's frame is thicker.** In qualifying, the frame
+  around the watched car's board is now as thick as the accent bar.
+- **The Tower's column changes over smoothly.** As the info column goes
+  out and comes back with the next figure, a name, figure or column title
+  it cuts across fades out at the edge instead of being sliced off.
+- **Live Timing by HyperTrace.** Every five minutes on air, a small panel
+  slides out beside the Tower's session bar for ten seconds: LIVE TIMING BY
+  and the HyperTrace wordmark.
+- **No image until you choose one.** The Tower, the starting grid and the
+  results table no longer show the HyperTrace wordmark when no image is
+  chosen in the Broadcast settings. The Image row reads None, and Remove
+  takes a chosen image off.
+
+### Stream
+
+- **Lighter on your PC.** The overlays in OBS are redrawn only as often as
+  the ones on your screen, and still smoothly while something on them
+  moves.
+
+### Fuel & VE calculators
+
+- **Laps left beside the level.** The fuel and VE levels are followed by
+  the laps they last at what the last lap used: 45.2L · 16.1 laps.
+- **A warning when you are low on the grid.** While you wait on the grid
+  before a race, the fuel or VE level blinks red if it is at or under the
+  level you choose, while there is still time to go back to the garage.
+  Le Mans Ultimate only, and off until you switch on Blink when low on the
+  grid in each calculator's settings.
+
+### Le Mans Ultimate
+
+- **The Innovative class is named right.** It read Innovation since 1.5.4,
+  on the boards and in Class colors. Its color and preset per class are
+  kept.
+- **Choose the logo a car flies.** Settings has a new Brands (LMU) row: it
+  opens the brand window Assetto Corsa already has, with the Le Mans
+  Ultimate cars you have met in a session. A car keeps its usual logo until
+  you give it another.
+
+### Assetto Corsa
+
+- **Drag a manufacturer onto a car.** In the brand window, a car could only
+  be dragged onto a manufacturer; now it works both ways, in the new Le
+  Mans Ultimate window too. Letting go just below the list no longer files
+  the car under a manufacturer scrolled out of sight.
+
+### iRacing
+
+- **Every class in your sessions can be given a color.** The Presets page
+  now lists every class you have met in a session, not only the ones you
+  drove, so a rival class's color and preset can be set too.
+
+---
+
 ## [1.5.4]
 
 ### Pedals

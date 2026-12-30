@@ -23,6 +23,12 @@ HyperTrace's own code or on the binary it distributes — unlike the GPLv3
 situation described below, which is why that distinction is spelled out
 here rather than left implicit.
 
+### YamlDotNet
+
+Copyright (c) Antoine Aubry and contributors.
+Licensed under the **MIT License**. Used by the iRacing SDK above to read the
+session-info block; HyperTrace only sets its version.
+
 ### SkiaSharp
 
 Copyright (c) Microsoft Corporation and contributors.
